@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>presonal website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/140c713704.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    
+    <div class="container">
+        <nav>
+             <img src="logo1.png" class="Logo">
+             <ul id="Sidemanu">
+                <li> <a href="#header">Home</a> </li>
+                <li> <a href="#About">About</a> </li>
+                <li> <a href="#Services">Services</a> </li>
+                <li> <a href="#portfolio">portfolio</a> </li>
+                <li> <a href="#Contact">Contact</a> </li>
+                <i class="fa fa-solid fa-xmark" onclick="closemanu()"></i>
+             </ul>
+             <i class="fa fa-solid fa-bars"onclick="openmanu()"></i>
+        </nav>
+        <div class="header-tax">
+            <P> UI/UX Designer</P>
+            <h1>Hi I'm <span> Atharv Kale</span></h1>
+        </div>
+    </div>
+</div>
+<!----------about--------->
+<div id="About">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                 <img src="">
+            </div>
+            <div class="about-col-2">
+                <h1 class name ="sub title">About me </h1>
+                <p>I am a UI/UX Designer who believes good design is all about understanding users.
+                     I love designing clean, meaningful interfaces and seamless user journeys.
+                      From wireframes to final visuals, I enjoy every step of the design process and strive to create experiences that make a real impact
+                    </p>
+                <div class ="tab-titles" >
+                    <p class="tab-likes active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-likes" onclick="opentab('Education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li> <span>UI/UX</span><br> designing web/app interfaces </UX></span></li>
+                        <li> <span>Web Developmant</span><br> Web App Developmant </UX></span></li>
+                        <li> <span>App Developmant</span><br> Building Android/ios apps </UX></span></li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="Education" >
+                    <ul>
+                        <li> <span>2022 - 2026</span><br> MIT College of Railway Engineering & Research, Barshi, Maharashtra.<br>Degree: Bachelors of Technology Engineering in Computer Science Engineering</UX></span></li>
+                        <li> <span>2020 - 2022 </span><br> Shri Shivaji Mahavidyalaya, Barshi, Maharashtra.<br>Degree-HSC</UX></span></li>
+                        <li> <span>2019-2020</span><br>Sulakhe English Medium School Barshi, Maharashtra. <br>Degree - SSC </UX></span></li>
+                    </ul>
+                </div>
+            </div>
+           
+            </div>
+            
+        </div>
+    </div>
+
+    <div id ="Services"> 
+            <div class="container">
+                 <h1 class name ="sub title">My Services </h1>
+                      <div class="Services-list">
+                         <div>
+                            <i class="fa-solid fa-code"></i>
+                            <h2>Web Design</h2>
+                            <p>The text talks about a situation where everything is calm, and the work is done with care and attention.</p>
+                            <a href="#">Learn more</a>
+
+                    </div>
+                    <div>
+                           <i class="fa-solid fa-crop-alt"></i>
+                            <h2>UI/UX Design</h2>
+                            <p>The text talks about a situation where everything is calm, and the work is done with care and attention.</p>
+                            <a href="#">Learn more</a>
+                            
+                    </div>
+                     <div>        
+                            <i class="fa-brands fa-app-store"></i>
+                            <h2>App design</h2>
+                            <p>The text talks about a situation where everything is calm, and the work is done with care and attention.</p>
+                            <a href="#">Learn more</a>
+                            
+                    </div>
+                </div>
+            </div>
+        </div>
+
+<div id="portfolio">
+    <div class="container">
+    <h1 class name ="sub title">My Work </h1>
+    <div class="work-list">
+        <div class="work">
+            <img src="work-1.png">
+            <div class="layer">
+                <h3>Social media App</h3>
+                <p>The app connects you the talented people around the world.
+                    download it from play store.</p>
+                   <a href="#"> <i class="fa-solid fa-link"></i></a> 
+            </div>
+        </div>
+        <div class="work">
+            <img src="work-2.png">
+            <div class="layer">
+                <h3>Music App</h3>
+                <p>The app connects you the talented people around the world.
+                    download it from play store.</p>
+                   <a href="#"> <i class="fa-solid fa-link"></i></a> 
+            </div>
+        </div>
+        <div class="work">
+            <img src="work-3.png">
+            <div class="layer">
+                <h3>Online shopping App</h3>
+                <p>The app connects you the talented people around the world.
+                    download it from play store.</p>
+                   <a href="#"> <i class="fa-solid fa-link"></i></a> 
+            </div>
+        </div>
+    </div>
+     <a   href="#" class="btn">see more</a>
+     </div>
+</div>
+
+
+
+
+<div class="contect">
+    <div class="container">
+        <div class="row">
+            <div class="contect-left">
+                <h1 class="sub-title">contect me</h1>
+                <p ><a href="#"><i class="fa-solid fa-message"></i></a> atharvkale3003@gmail.com</p>
+                <p><a   href="#"><i class="fa-solid fa-phone"></i></a> +91 8605305628</p>
+                <div class="social-icons">
+                <a   href="https://www.linkedin.com/in/atharv-kale-253331280"><i class="fa-brands fa-linkedin"></i></a>
+                <a   href="https://www.instagram.com/atharv_kale6710"><i class="fa-brands fa-instagram"></i></a>
+            
+                </div>
+                <a href="" class="btn btn2" download="">Download CV</a> 
+            </div>
+            <div class="contect-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your email" required>
+                    <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                    <button type="submit"class="btn btn2">submit</button>              
+                 </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+     <script>
+        
+        var tablinks = document.getElementsByClassName("tab-likes");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab (tabname){
+            for (tablink of tablinks){
+                tablink.classList.remove("active-link")
+            }
+            
+         for (tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab")
+         }
+                 
+         event.currentTarget.classList.add("active-link")
+        document.getElementById(tabname).classList.add("active-tab");
+
+
+        }
+
+     </script>
+     <script>
+        var Sidemanu = document.getElementById("Sidemanu");
+
+        function openmanu(){
+      Sidemanu.style.right = "0";
+         }
+
+          function closemanu(){
+      Sidemanu.style.right = "-200px";
+         }
+        
+
+         
+
+
+     </script>
+    
+</body>
+</html>
